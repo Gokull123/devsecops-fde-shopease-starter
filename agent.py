@@ -2,7 +2,7 @@ import re
 import sqlite3
 import os
 
-LLM_API_KEY = "XXYYZZ"
+LLM_API_KEY = "XXYsfkfszjgjfgbk87ykb4sgk3kh45YZZ"
 
 # solution 2 in YAML File:
 #env:
